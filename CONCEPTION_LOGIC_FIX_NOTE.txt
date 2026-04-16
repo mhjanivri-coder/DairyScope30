@@ -1,0 +1,4 @@
+v3 repair:
+- Fixed blank-screen bug caused by uiSelectedAnimal referencing activeAnimal before declaration.
+- Fixed bull AI year options guard to use activeAnimal safely.
+- Kept conception summary logic from v2: AI by AI date, conception by conception date.
